@@ -1,0 +1,28 @@
+{
+  "name": "@repo/host",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "rspack build",
+    "check": "biome check --write",
+    "dev": "rspack dev",
+    "format": "biome format --write",
+    "preview": "rspack preview"
+  },
+  "dependencies": {
+    "@module-federation/enhanced": "^0.22.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "zephyr-rspack-plugin": "^0.1.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.2",
+    "@rspack/cli": "^1.6.8",
+    "@rspack/core": "^1.6.8",
+    "@rspack/plugin-react-refresh": "^1.5.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "react-refresh": "^0.18.0",
+    "typescript": "^5.9.3"
+  }
+}
